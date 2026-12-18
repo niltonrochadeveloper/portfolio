@@ -37,6 +37,13 @@ const personalProject = {
 
 const projects: Project[] = [
   {
+    title: "Insert Coin Gamer",
+    type: "Portal de notícias + CMS",
+    tech: "Next.js, React, TypeScript, ADSense, Supabase, Vercel, AI, Firebase, SEO, Google Analytics, Google Tag Manager",
+    url: "https://insertcoingamer.com",
+    image: "/projetos/prints/insertcoingamer/blog/1.webp",
+  },
+  {
     title: "Aplicativo Trigg",
     type: "Aplicativo",
     tech: "React Native, Redux, Firebase, API Rest",
@@ -129,13 +136,13 @@ export default function Home() {
           <h1 className="mt-4 text-5xl md:text-6xl font-extrabold leading-[1.05] bg-gradient-to-r from-[#7f3cff] to-[#00c6ff] bg-clip-text text-transparent">
             Nilton Rocha
           </h1>
-          <p className="mt-4 text-lg text-foreground/80 font-medium">
+          <p className="text-xl text-foreground/80 font-medium">
             {t("hero.role")}
           </p>
-          <p className="mt-4 text-sm text-foreground/60">
+          {/* <p className="mt-4 text-sm text-foreground/60">
             TypeScript | React Native | Flutter | React | Next.js | Node.js |
             Angular | PHP | Laravel
-          </p>
+          </p> */}
           <div className="mt-8 flex flex-wrap gap-3">
             <Button
               asChild
@@ -297,7 +304,7 @@ export default function Home() {
           </div>
         </a>
 
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {projects.map((project) => (
             <a
               key={project.title}

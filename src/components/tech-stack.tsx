@@ -25,10 +25,11 @@ const techs: Tech[] = [
   { name: "Next.js", slug: "nextjs", level: 9, darkInvert: true },
   { name: "React Native", slug: "reactnative", level: 8 },
   { name: "Node.js", slug: "nodejs", level: 8 },
-  { name: "NestJS", slug: "nestjs", level: 7 },
+  { name: "NestJS", slug: "nestjs", level: 8 },
   { name: "Angular", slug: "angularjs", level: 7 },
   { name: "Flutter", slug: "flutter", level: 7 },
   { name: "Java", slug: "java", level: 6 },
+  { name: "C#", slug: "csharp", level: 5 },
   { name: "Python", slug: "python", level: 6 },
   { name: "PHP", slug: "php", level: 7 },
   { name: "Laravel", slug: "laravel", level: 7 },
@@ -41,6 +42,10 @@ const techs: Tech[] = [
     level: 9,
   },
   { name: "Google Cloud", slug: "googlecloud", level: 6 },
+  { name: "Docker", slug: "docker", level: 7 },
+  { name: "PostgreSQL", slug: "postgresql", level: 8 },
+  { name: "MySQL", slug: "mysql", level: 7 },
+  { name: "MongoDB", slug: "mongodb", level: 7 },
 ];
 
 const skills: Skill[] = [
@@ -74,7 +79,7 @@ export function TechStack() {
       <div className="bg-card/90 rounded-lg p-6 shadow-lg">
         <h3 className="text-lg font-semibold">{t("tech.title")}</h3>
         <p className="mt-2 text-sm text-foreground/70">{t("tech.subtitle")}</p>
-        <ul className="mt-5 grid gap-4 sm:grid-cols-2">
+        <ul className="mt-5 grid gap-4 sm:grid-cols-3">
           {techs.map((tech) => (
             <li key={tech.name} className="flex items-center gap-3">
               <img
